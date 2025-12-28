@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [UI Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <test thread-count="5" name="Web(failed)" verbose="0">
+    <groups>
+      <run>
+        <include name="web"/>
+        <include name="web"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="web.tests.WikipediaWebTests">
+        <methods>
+          <include name="article_hasTableOfContents"/>
+          <include name="openMainPage_hasCorrectHeading"/>
+          <include name="tearDown"/>
+          <include name="searchArticle_opensCorrectTitle"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- web.tests.WikipediaWebTests -->
+    </classes>
+  </test> <!-- Web(failed) -->
+</suite> <!-- Failed suite [UI Suite] -->

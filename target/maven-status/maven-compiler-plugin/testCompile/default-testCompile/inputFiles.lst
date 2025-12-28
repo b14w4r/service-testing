@@ -1,0 +1,9 @@
+/home/herbobra/Coding/Coding/mephi/autotests-ui/src/test/java/mobile/screens/ArticleScreen.java
+/home/herbobra/Coding/Coding/mephi/autotests-ui/src/test/java/mobile/screens/OnboardingScreen.java
+/home/herbobra/Coding/Coding/mephi/autotests-ui/src/test/java/mobile/screens/SearchScreen.java
+/home/herbobra/Coding/Coding/mephi/autotests-ui/src/test/java/mobile/tests/WikipediaMobileTests.java
+/home/herbobra/Coding/Coding/mephi/autotests-ui/src/test/java/utils/Cfg.java
+/home/herbobra/Coding/Coding/mephi/autotests-ui/src/test/java/web/pages/BaseWebPage.java
+/home/herbobra/Coding/Coding/mephi/autotests-ui/src/test/java/web/pages/WikiArticlePage.java
+/home/herbobra/Coding/Coding/mephi/autotests-ui/src/test/java/web/pages/WikiMainPage.java
+/home/herbobra/Coding/Coding/mephi/autotests-ui/src/test/java/web/tests/WikipediaWebTests.java
